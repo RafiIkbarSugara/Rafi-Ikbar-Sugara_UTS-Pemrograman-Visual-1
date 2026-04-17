@@ -1,0 +1,16 @@
+C:\Users\HYPE AMD\source\repos\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\bin\Debug\net10.0-windows\Rafi Ikbar Sugara_UTS Pemrograman Visual 1.exe
+C:\Users\HYPE AMD\source\repos\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\bin\Debug\net10.0-windows\Rafi Ikbar Sugara_UTS Pemrograman Visual 1.deps.json
+C:\Users\HYPE AMD\source\repos\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\bin\Debug\net10.0-windows\Rafi Ikbar Sugara_UTS Pemrograman Visual 1.runtimeconfig.json
+C:\Users\HYPE AMD\source\repos\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\bin\Debug\net10.0-windows\Rafi Ikbar Sugara_UTS Pemrograman Visual 1.dll
+C:\Users\HYPE AMD\source\repos\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\bin\Debug\net10.0-windows\Rafi Ikbar Sugara_UTS Pemrograman Visual 1.pdb
+C:\Users\HYPE AMD\source\repos\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\obj\Debug\net10.0-windows\Rafi_Ikbar_Sugara_UTS_Pemrograman_Visual_1.Form1.resources
+C:\Users\HYPE AMD\source\repos\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\obj\Debug\net10.0-windows\Rafi Ikbar Sugara_UTS Pemrograman Visual 1.vbproj.GenerateResource.cache
+C:\Users\HYPE AMD\source\repos\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\obj\Debug\net10.0-windows\Rafi Ikbar Sugara_UTS Pemrograman Visual 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HYPE AMD\source\repos\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\obj\Debug\net10.0-windows\Rafi Ikbar Sugara_UTS Pemrograman Visual 1.AssemblyInfoInputs.cache
+C:\Users\HYPE AMD\source\repos\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\obj\Debug\net10.0-windows\Rafi Ikbar Sugara_UTS Pemrograman Visual 1.AssemblyInfo.vb
+C:\Users\HYPE AMD\source\repos\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\obj\Debug\net10.0-windows\Rafi Ikbar Sugara_UTS Pemrograman Visual 1.vbproj.CoreCompileInputs.cache
+C:\Users\HYPE AMD\source\repos\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\obj\Debug\net10.0-windows\Rafi Ikbar Sugara_UTS Pemrograman Visual 1.dll
+C:\Users\HYPE AMD\source\repos\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\obj\Debug\net10.0-windows\refint\Rafi Ikbar Sugara_UTS Pemrograman Visual 1.dll
+C:\Users\HYPE AMD\source\repos\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\obj\Debug\net10.0-windows\Rafi Ikbar Sugara_UTS Pemrograman Visual 1.pdb
+C:\Users\HYPE AMD\source\repos\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\obj\Debug\net10.0-windows\Rafi Ikbar Sugara_UTS Pemrograman Visual 1.genruntimeconfig.cache
+C:\Users\HYPE AMD\source\repos\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\Rafi Ikbar Sugara_UTS Pemrograman Visual 1\obj\Debug\net10.0-windows\ref\Rafi Ikbar Sugara_UTS Pemrograman Visual 1.dll

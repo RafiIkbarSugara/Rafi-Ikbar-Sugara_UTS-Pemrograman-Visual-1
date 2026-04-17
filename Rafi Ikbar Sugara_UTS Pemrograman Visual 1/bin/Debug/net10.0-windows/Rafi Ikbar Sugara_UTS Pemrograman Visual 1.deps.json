@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Rafi Ikbar Sugara_UTS Pemrograman Visual 1/1.0.0": {
+        "runtime": {
+          "Rafi Ikbar Sugara_UTS Pemrograman Visual 1.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Rafi Ikbar Sugara_UTS Pemrograman Visual 1/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
